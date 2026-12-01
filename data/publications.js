@@ -419,6 +419,7 @@ const PUBLICATIONS = {
     "Bulut, O. (Under review). Model or scaffold? Decomposing the ability of AI coding agents with explanatory item response theory. Manuscript submitted for publication.",
     "Bulut, O., &amp; Dilek, I. (Under review). Silicon respondents are too tidy: An anchored benchmark of LLM-generated personality data. Manuscript submitted for publication.",
     "Bulut, O., &amp; Dilek, I. (Under review). Evaluating whether LLM-generated respondents can stand in for real people in personality assessment: A cross-national comparison. Manuscript submitted for publication.",
+    "Wei, Y., Li, X., Greenshaw, A., Baxter, A., Cao, B., Zhang, Y., Bulut, O., Kutcher, S., &amp; Silverstone, P. (Under review). Mental health literacy in first-year post-secondary programming increases problem endorsement and joint help-seeking: A multi-site quasi-experiment. Manuscript submitted for publication.",
     "Bulut, O., &amp; Walsh, C. (Under review). Beyond the text: Validating AI-generated feedback with evidence from quality assurance, score prediction, and student engagement. Manuscript submitted for publication.",
     "Bulut, O., Clelland, A., &amp; Wongvorachan, T. (Under review). A human-in-the-loop framework for generating actionable insights to improve Canadian students’ mathematics outcomes. Manuscript submitted for publication.",
     "Tan, B., Liu, X., &amp; Bulut, O. (Under review). Uncovering behavioral signals of early test quitting in digital assessments: A deep learning and n-gram approach. Manuscript submitted for publication.",
