@@ -2211,3 +2211,30 @@ a.paper-card:hover, a.paper-card:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .stream-svg .clip-rect, .stream-svg .s-label, .stream-svg .layer { transition: none; }
 }
+
+/* My Lab: group logo to the right of the intro text; above it on phones.
+   The logo is transparent with dark green type, so in dark mode it sits on a
+   light card to stay legible. */
+.lab-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 48px;
+}
+.lab-hero-logo img {
+  display: block;
+  width: clamp(200px, 22vw, 260px);
+  height: auto;
+}
+:root[data-theme="dark"] .lab-hero-logo {
+  background: #f7f8f3;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+@media (max-width: 760px) {
+  .lab-hero { grid-template-columns: 1fr; gap: 20px; }
+  .lab-hero-logo { order: -1; justify-self: start; }
+  .lab-hero-logo img { width: 150px; }
+  :root[data-theme="dark"] .lab-hero-logo { padding: 12px; border-radius: 14px; }
+}
