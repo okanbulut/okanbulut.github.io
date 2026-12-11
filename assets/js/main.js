@@ -448,7 +448,7 @@
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var SPEED = 40;          // pixels per second
     var RESUME_AFTER = 3500; // ms of quiet before rolling again
-    var pos = 0, last = 0, holdUntil = 0, hovering = false, focused = false, visible = true;
+    var pos = 0, last = 0, holdUntil = 0, visible = true;
     var period = function () { return track.children[cards.length].offsetLeft - track.children[0].offsetLeft; };
     var step = function () { var c = track.children[0]; return c.offsetWidth + parseFloat(getComputedStyle(track).columnGap || 20); };
     var hold = function () { holdUntil = performance.now() + RESUME_AFTER; };
@@ -472,13 +472,12 @@
     ["wheel", "touchstart", "touchmove", "keydown"].forEach(function (e) {
       root.addEventListener(e, hold, { passive: true });
     });
-    root.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hovering = true; });
-    root.addEventListener("pointerleave", function () { hovering = false; hold(); });
-    // Only keyboard focus pauses the row; a mouse press (e.g. a drag) does not.
-    root.addEventListener("focusin", function () {
-      try { focused = !!root.querySelector(":focus-visible") || root.matches(":focus-visible"); } catch (e) { focused = true; }
-    });
-    root.addEventListener("focusout", function () { focused = false; hold(); });
+    // A moving mouse or keyboard focus pauses the row, but only for a few
+    // seconds: a cursor left resting on the row, or a card that stays focused
+    // after it was opened, must not stop it for good.
+    root.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") hold(); }, { passive: true });
+    root.addEventListener("pointerleave", hold);
+    root.addEventListener("focusin", hold);
 
     var go = function (dir) {
       hold();
@@ -508,7 +507,7 @@
       if (Math.abs(dx) > 5) { drag.moved = true; root.classList.add("dragging"); }
       if (drag.moved) { hold(); root.scrollLeft = drag.left - dx; }
     });
-    window.addEventListener("pointerup", function () {
+    var endDrag = function () {
       if (!drag) return;
       var moved = drag.moved; drag = null;
       root.classList.remove("dragging");
@@ -517,7 +516,13 @@
         root.addEventListener("click", swallow, true);
         setTimeout(function () { root.removeEventListener("click", swallow, true); }, 0);
       }
-    });
+    };
+    // Any way a press can end (including the browser taking it over, or the
+    // window losing focus) ends the drag, so the row never stays stuck.
+    window.addEventListener("pointerup", endDrag);
+    window.addEventListener("pointercancel", endDrag);
+    window.addEventListener("blur", endDrag);
+    document.addEventListener("visibilitychange", endDrag);
     root.addEventListener("dragstart", function (e) { e.preventDefault(); });
 
     if ("IntersectionObserver" in window) {
@@ -527,7 +532,7 @@
     var tick = function (now) {
       var dt = last ? Math.min(now - last, 100) : 0;
       last = now;
-      if (visible && !hovering && !focused && !drag && !document.hidden && now > holdUntil) {
+      if (visible && !drag && !document.hidden && now > holdUntil) {
         pos += SPEED * dt / 1000;
         var p = period();
         if (pos >= p) pos -= p;
