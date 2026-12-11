@@ -416,7 +416,7 @@ const PUBLICATIONS = {
   ],
 
   underReview: [
-    "Bulut, O. (Under review). Model or scaffold? Decomposing the ability of AI coding agents with explanatory item response theory. Manuscript submitted for publication.",
+    "Bulut, O. (Under review). Model or scaffold? Decomposing the ability of AI coding agents with explanatory item response theory. Manuscript submitted for publication. https://doi.org/10.48550/arXiv.2611.41619",
     "Bulut, O., &amp; Dilek, I. (Under review). Silicon respondents are too tidy: An anchored benchmark of LLM-generated personality data. Manuscript submitted for publication.",
     "Bulut, O., &amp; Dilek, I. (Under review). Evaluating whether LLM-generated respondents can stand in for real people in personality assessment: A cross-national comparison. Manuscript submitted for publication.",
     "Wei, Y., Li, X., Greenshaw, A., Baxter, A., Cao, B., Zhang, Y., Bulut, O., Kutcher, S., &amp; Silverstone, P. (Under review). Mental health literacy in first-year post-secondary programming increases problem endorsement and joint help-seeking: A multi-site quasi-experiment. Manuscript submitted for publication.",
