@@ -139,7 +139,7 @@ const PUBLICATIONS = {
     {
       year: "2026",
       items: [
-        "Bulut, O., &amp; Daniels, L. M. (In press). From black boxes to open books: Leveraging explainable AI to sustain student motivation. <em>Educational Studies Moscow</em>.",
+        "Bulut, O., &amp; Daniels, L. M. (2026). From black boxes to open books: Leveraging explainable AI to sustain student motivation. <em>Educational Studies Moscow, 2</em>(3), 49–76. https://doi.org/10.17323/vo-2026-33732",
         "Bulut, O., &amp; Dilek, I. (2026). Evaluating whether LLM-generated respondents can stand in for real people in personality assessment: A cross-national comparison. <em>Psychology International, 8</em>(4), Article 85. https://doi.org/10.3390/psycholint8040085",
         "Bulut, O. (2026). Auditing the chain: Algorithmic opacity, criterion bias, and fairness drift in AI-supported measurement. a commentary on cheng. <em>Psychometrika</em>, 1–5. https://doi.org/10.1017/psy.2026.10151",
         "Bulut, O. (2026). mirtverse: Accessible, AI-ready item response theory in R with mirt. <em>PsyArXiv</em>. https://doi.org/10.31234/osf.io/j9ya7_v1",
