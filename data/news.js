@@ -26,6 +26,11 @@ const NEWS_HOME_FROM_YEAR = 2026;
 
 const NEWS = [
   {
+  date: "December 2026",
+  lab: true,
+  html: "Our <strong>2026 in review</strong> report is out. It is a short flipbook that looks back on the papers and conference talks Bulut Research Group members and former advisees produced this year, from AI-generated feedback and synthetic data to test-taking effort and pace. <a href='https://www.okanbulut.com/lab/2026-in-review/'>Read the flipbook</a> or <a href='https://www.okanbulut.com/lab/2026-in-review/Bulut_Research_Group_2026.pdf'>download the PDF</a>.",
+  },
+  {
   date: "November 2026",
   html: "I'll be a panelist at <strong>Learning and Teaching with AI: EQUAL-AI K–12 Education Forum</strong>, hosted at OISE, University of Toronto, on Tuesday, November 24 (10:00 a.m. to 12:00 p.m. ET), at the Dr. Eric Jackman Institute of Child Study. The forum brings together educators and researchers from across Canada to explore how AI is reshaping children's learning, teaching, and assessment. Attendance is in person or by livestream (<a href='https://oise.jotform.com/263014444504852'>register here</a>).",
   },
