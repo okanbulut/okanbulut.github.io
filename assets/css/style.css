@@ -2270,3 +2270,12 @@ a.paper-card:hover, a.paper-card:focus-visible {
   .lab-hero-logo img { width: 150px; }
   :root[data-theme="dark"] .lab-hero-logo { padding: 12px; border-radius: 14px; }
 }
+
+/* Software: hex sticker logos on package cards */
+.card .card-logo {
+  display: block;
+  width: 70px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 16px;
+}
