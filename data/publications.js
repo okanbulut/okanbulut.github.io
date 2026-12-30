@@ -417,6 +417,7 @@ const PUBLICATIONS = {
   ],
 
   underReview: [
+    "González, A., Bulut, O., Yildirim-Erbasli, S. N., Gorgun, G., &amp; Ulitzsch, E. (Under review). When the respondent is a bot: Comparing supervised and unsupervised detection of AI-generated responses in financial well-being surveys. Manuscript submitted for publication.",
     "Alemdag, E., Gorgun, G., Bulut, O., &amp; Lindner, M. A. (Under review). Uncovering students’ help-seeking patterns in GenAI-supported problem solving: Evidence from sequence and cluster analyses. Manuscript submitted for publication.",
     "Bulut, O. (Under review). Model or scaffold? Decomposing the ability of AI coding agents with explanatory item response theory. Manuscript submitted for publication. https://doi.org/10.48550/arXiv.2611.41619",
     "Bulut, O., &amp; Dilek, I. (Under review). Silicon respondents are too tidy: An anchored benchmark of LLM-generated personality data. Manuscript submitted for publication.",
